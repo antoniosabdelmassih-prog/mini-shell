@@ -1,0 +1,9 @@
+# Compiled object files
+*.o
+
+# Executable
+myshell
+
+# Temporary files
+*.tmp
+*.log
